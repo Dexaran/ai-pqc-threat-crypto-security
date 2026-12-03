@@ -18,7 +18,7 @@ On December 02, 2026 ONCD, NSA and CISA published the [Joint Statement on Recent
 This announcement only declares the Anthropic's support of the previously issued U.S. government statement. Thats it.
 
 ### Joint ONCD, NSA and CISA statement
->SI advances do not present an immediate and widespread threat to that cryptography -- cite from the documemt
+>SI advances do not present an immediate and widespread threat to that cryptography -- cite from the document
 
 The statement notes that the rapid development of AI technologies could reveal new risks related to mathematical methods for ensuring security (such as cryptography). As the result a higher level of coordination and cooperation between the biggest tech companies is required.
 
@@ -28,7 +28,7 @@ The document explicitly states that there are no immediate threats uncovered.
 
 ### There is no call to action
 
-Typically, when a high or critical severity problem is discovered the announcement of that problem should contain a recommendation to users i.e. "do not move your funds" / "move your funds to a new wallet as soon as possible" / "there is nothing you can do, stay patient and wait for the next announcement" / "send us your data - it might help us in some way". The absence of the call to action indicates that there is no immediate threat, moreover it is written in the document.
+Typically, when a high or critical severity problem is discovered the announcement of that problem should contain a recommendation to users (or in case of a governmental announcement - companies) i.e. "do not move your funds" / "move your funds to a new wallet as soon as possible" / "there is nothing you can do, stay patient and wait for the next announcement" / "send us your data - it might help us in some way". The absence of the call to action indicates that there is no immediate threat, moreover it is written in the document. In essence, the document contains nothing more than a declaration of the need for future cooperation to prevent potential threats.
 
 There was no call to action subsequently released by any other parties.
 
