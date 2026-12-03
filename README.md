@@ -26,9 +26,17 @@ The document explicitly states that there are no immediate threats uncovered.
 
 ## What it actually means
 
+### There is no call to action
 
+Typically, when a high or critical severity problem is discovered the announcement of that problem should contain a recommendation to users i.e. "do not move your funds" / "move your funds to a new wallet as soon as possible" / "there is nothing you can do, stay patient and wait for the next announcement" / "send us your data - it might help us in some way". The absence of the call to action indicates that there is no immediate threat, moreover it is written in the document.
 
-## Cryptography risks
+There was no call to action subsequently released by any other parties.
+
+### Cryptography risks and breaches
+
+Cryptography breaches do not look like the "theft of a password" where If a hacker gains access to a password, they can immediately access the data that the password protects.
+
+Cryptography operates with time boundaries. 
 
 ## References
 
