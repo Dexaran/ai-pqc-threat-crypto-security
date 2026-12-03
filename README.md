@@ -48,4 +48,11 @@ Post-quantum cryptography (PQC) is already a part of most crypto platform's road
 
 ## About the author, citation and license
 
+Dexaran, independent security engineer, smart-contract developer & security auditor:
+
+- Founder of [Ethereum Commonwealth](https://github.com/EthereumCommonwealth), core [Ethereum Classic development team](https://www.ethereumclassic.org/community/teams)
+- Founder of [Callisto Security Department](https://audits.callisto.network/)
+- Author of [ERC-223 token standard](https://eips.ethereum.org/EIPS/eip-223)
+- I DDOS'ed EOS - one of the largest smart-contract platforms in 2019 - and froze its mainnet for a month ([copy of the original article](https://web.archive.org/web/20200507144344/https://www.eosgo.io/blog/Eos-network-congestion-by-ddos-analysis/) / [my original gist](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f))
+
 Cite as: Dexaran (2026). What Anthropic, NSA and CISA Actually Said About AI and Cryptography. [https://github.com/Dexaran/ai-pqc-threat-crypto-security](https://github.com/Dexaran/ai-pqc-threat-crypto-security/edit/main/README.md). Text licensed under CC BY 4.0.
