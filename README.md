@@ -6,7 +6,7 @@
 
 ## TL;DR
 
--
+AI development and recent announcements have given rise to the view that the crypto industry faces a potential collapse due to vulnerabilities in cryptography. Official documents do not disclose any actual threats. Crypto industry and projects are well-suited to deal with technical problems and I don't see any difference between the current situation and multiple problems that were successfully solved throughout the years.
 
 ## What happened?
 
@@ -53,6 +53,6 @@ Dexaran, independent security engineer, smart-contract developer & security audi
 - Founder of [Ethereum Commonwealth](https://github.com/EthereumCommonwealth), core [Ethereum Classic development team](https://www.ethereumclassic.org/community/teams)
 - Founder of [Callisto Security Department](https://audits.callisto.network/)
 - Author of [ERC-223 token standard](https://eips.ethereum.org/EIPS/eip-223)
-- I DDOS'ed EOS - one of the largest smart-contract platforms in 2019 - and froze its mainnet for a month ([copy of the original article](https://web.archive.org/web/20200507144344/https://www.eosgo.io/blog/Eos-network-congestion-by-ddos-analysis/) / [my original gist](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f))
+- I designed and executed one of the largest consensus-level attacks on EOS - [top7 CMC crypto](https://coinmarketcap.com/historical/20191006/) in 2019 ([copy of the original article](https://web.archive.org/web/20200507144344/https://www.eosgo.io/blog/Eos-network-congestion-by-ddos-analysis/) / [my original gist](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f))
 
 Cite as: Dexaran (2026). What Anthropic, NSA and CISA Actually Said About AI and Cryptography. [https://github.com/Dexaran/ai-pqc-threat-crypto-security](https://github.com/Dexaran/ai-pqc-threat-crypto-security/edit/main/README.md). Text licensed under CC BY 4.0.
