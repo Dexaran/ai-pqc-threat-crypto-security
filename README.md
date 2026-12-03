@@ -40,6 +40,10 @@ This does not mean that a hacker can immediately steal private keys they want - 
 
 ### Crypto attacks
 
+Technical level problems are not new to crypto. There were [51%-attacks](https://gist.github.com/Dexaran/b7c23ec264019665cffd35d35bc26ee9), [Sybil attacks](https://www.lightspark.com/glossary/sybil-attack-in-crypto), DDOS attacks (I even [designed and executed this one](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f) myself) and other consensus-level attacks.
+
+Post-quantum cryptography (PQC) is already a part of most crypto platform's roadmaps. For example Ethereum [already plans](https://ethereum.org/roadmap/security/quantum-resistance/) to migrate to PQC by 2029.
+
 ## References
 
 ## About the author, citation and license
