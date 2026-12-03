@@ -40,11 +40,11 @@ This does not mean that a hacker can immediately steal private keys they want - 
 
 ### Crypto attacks
 
-Technical level problems are not new to crypto. There were [51%-attacks](https://gist.github.com/Dexaran/b7c23ec264019665cffd35d35bc26ee9), [Sybil attacks](https://www.lightspark.com/glossary/sybil-attack-in-crypto), DDOS attacks (I even [designed and executed this one](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f) myself) and other consensus-level attacks.
+Technical level problems are not new to crypto. There were [51%-attacks](https://gist.github.com/Dexaran/b7c23ec264019665cffd35d35bc26ee9), [Sybil attacks](https://www.lightspark.com/glossary/sybil-attack-in-crypto), DDOS attacks (I even [designed and executed this one](https://gist.github.com/Dexaran/c5488ba4fe28ba871dc8dcc023b9bf0f) myself), [pure software bugs](https://www.spark.money/research/bitcoin-consensus-bug-historical-analysis) and other consensus-level problems.
+
+Cryptographic risks are no different from any other type of technical challenge, and the founding teams of crypto projects are well-equipped to address them—typically, they already possess experience of dealing with technical issues. For example here is [my 51%-attack solution for Ethereum Classic](https://ecips.ethereumclassic.org/ECIPs/ecip-1092). Sometimes there can be multiple competing solutions and multiple independent parties advocating for their own ones requiring the process of achieving consensus among participants so normally there are more solutions than there are problems in such projects.
 
 Post-quantum cryptography (PQC) is already a part of most crypto platform's roadmaps. For example Ethereum [already plans](https://ethereum.org/roadmap/security/quantum-resistance/) to migrate to PQC by 2029.
-
-## References
 
 ## About the author, citation and license
 
