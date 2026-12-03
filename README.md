@@ -34,12 +34,14 @@ There was no call to action subsequently released by any other parties.
 
 ### Cryptography risks and breaches
 
-Cryptography breaches do not look like the "theft of a password" where If a hacker gains access to a password, they can immediately access the data that the password protects.
+Cryptography breaches do not look like the "theft of a password" where if a hacker gains access to a password, they can immediately access the data that the password protects. Cryptography risk is a situation where it was assumed that a hacker needs to spend 1000 years to bruteforce a key but then a method to do that in just 20 years is discovered. 
 
-Cryptography operates with time boundaries. It could be assumed that if it takes 1000 years to bruteforce a private key then the key is secure enough since any attempt to break it is economically inefficient. The development of a method that would allow to speed up the process to a point where it would take 20 years to get the key would be considered a serious cryptography risk since such an attack would be possible within a human lifespan. This does not mean that a hacker can immediately steal private keys they want - at first it only indicates the significant decrease of the timeframe which is assumed to be sufficient to gain access to that key.
+This does not mean that a hacker can immediately steal private keys they want - at first it only indicates the significant decrease of the amount of time assumed to be sufficient to gain access to that key.
+
+### Crypto attacks
 
 ## References
 
 ## About the author, citation and license
 
-*Short bio with links. Cite as: Your Name (YYYY). Title. URL / DOI. Text licensed under CC BY 4.0.*
+Cite as: Dexaran (2026). What Anthropic, NSA and CISA Actually Said About AI and Cryptography. [https://github.com/Dexaran/ai-pqc-threat-crypto-security](https://github.com/Dexaran/ai-pqc-threat-crypto-security/edit/main/README.md). Text licensed under CC BY 4.0.
