@@ -36,7 +36,7 @@ There was no call to action subsequently released by any other parties.
 
 Cryptography breaches do not look like the "theft of a password" where If a hacker gains access to a password, they can immediately access the data that the password protects.
 
-Cryptography operates with time boundaries. 
+Cryptography operates with time boundaries. It could be assumed that if it takes 1000 years to bruteforce a private key then the key is secure enough since any attempt to break it is economically inefficient. The development of a method that would allow to speed up the process to a point where it would take 20 years to get the key would be considered a serious cryptography risk since such an attack would be possible within a human lifespan. This does not mean that a hacker can immediately steal private keys they want - at first it only indicates the significant decrease of the timeframe which is assumed to be sufficient to gain access to that key.
 
 ## References
 
