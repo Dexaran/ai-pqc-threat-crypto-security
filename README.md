@@ -12,16 +12,10 @@
 
 On December 02, 2026 CISA published the [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities). Later on December 02, 2026 Anthropic - the developer of the Claude AI - released a [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography). These announcements sparked panic on crypto market and caused a subsequent price drop.
 
-## The documents
-
-| Document | Published by | Date | Link |
-|---|---|---|---|
-| *Title* | *Author/organization* | *Date* | *Link* |
-
 ## What each document says
 
 ### Anthropic announcement
--
+This announcement only declares the Anthropic's support of the previously issued U.S. government statement. Thats it.
 
 ### Joint ONCD, NSA and CISA statement
 -
