@@ -19,6 +19,7 @@ This announcement only declares the Anthropic's support of the previously issued
 
 ### Joint ONCD, NSA and CISA statement
 >SI advances do not present an immediate and widespread threat to that cryptography -- cite from the document
+>
 >(SI = Super Intelligence = AI)
 
 The statement notes that the rapid development of AI technologies could reveal new risks related to mathematical methods for ensuring security (such as cryptography). As the result a higher level of coordination and cooperation between the biggest tech companies is required.
